@@ -28,10 +28,10 @@ const colorClasses: Record<ColorKey, { icon: string; chipBg: string; chipBorder:
 };
 
 const roles = [
-  { role: 'manager' as UserRole,  title: 'Manager',    name: 'Gautam Mahli',  description: 'Full fleet oversight, analytics, and security monitoring.', icon: Shield,     color: 'primary' as ColorKey },
-  { role: 'client' as UserRole,   title: 'Client',     name: 'Deepak Mahli',  description: 'Track your deliveries and verify fuel receipts.',           icon: Users,      color: 'success' as ColorKey },
-  { role: 'operator' as UserRole, title: 'Dispatcher', name: 'Praveen Mahli', description: 'Assign trips, monitor routes, and manage operations.',      icon: Navigation, color: 'warning' as ColorKey },
-  { role: 'driver' as UserRole,   title: 'Driver',     name: 'Vivek Mahli',   description: 'View assigned trips and update delivery status.',           icon: Truck,      color: 'accent' as ColorKey },
+  { role: 'manager' as UserRole,  title: 'Manager',    name: 'Rohit Hembram',  description: 'Full fleet oversight, analytics, and security monitoring.', icon: Shield,     color: 'primary' as ColorKey },
+  { role: 'client' as UserRole,   title: 'Client',     name: 'Scarlett Johanson',  description: 'Track your deliveries and verify fuel receipts.',           icon: Users,      color: 'success' as ColorKey },
+  { role: 'operator' as UserRole, title: 'Dispatcher', name: 'Gautam Mahli', description: 'Assign trips, monitor routes, and manage operations.',      icon: Navigation, color: 'warning' as ColorKey },
+  { role: 'driver' as UserRole,   title: 'Driver',     name: 'Badal Oraon',   description: 'View assigned trips and update delivery status.',           icon: Truck,      color: 'accent' as ColorKey },
 ];
 
 // Auto slider (no onLoad gating)
@@ -76,11 +76,11 @@ const LoginScreen = ({ onLogin }: LoginScreenProps) => {
         <div className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img src={logoPng} alt="ANPTCO Logo" className="w-14 h-14 md:w-16 md:h-16 object-contain rounded-xl shadow-sm" />
-            <span className="text-2xl md:text-3xl font-black tracking-tight">ANPTCO</span>
+            <span className="text-2xl md:text-3xl font-black tracking-tight">IGNITE</span>
           </div>
           <div className="hidden md:flex items-center gap-2">
             <span className="text-xs text-gray-500">Developed by</span>
-            <span className="text-sm font-semibold">Mahli</span>
+            <span className="text-sm font-semibold">Hembram</span>
           </div>
         </div>
       </header>
@@ -223,7 +223,7 @@ const LoginScreen = ({ onLogin }: LoginScreenProps) => {
       {/* Footer */}
       <footer className="mt-10 border-t border-white/50 bg-white/60 backdrop-blur">
         <div className="mx-auto max-w-7xl px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-gray-600">© {new Date().getFullYear()} ANPTCO. All rights reserved.</p>
+          <p className="text-xs text-gray-600">© {new Date().getFullYear()} IGNITE. All rights reserved.</p>
           <p className="text-xs text-gray-600">RAKAN • Retail • Alert • Knowledgeable • And • Notify</p>
         </div>
       </footer>
